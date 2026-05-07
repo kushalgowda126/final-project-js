@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake API Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Stackly Fassion App</h1>
+
+  <div class="controls">
+  <input type="text" id="search" placeholder="Search products..." />
+
+
+  <select id="category">
+    <option value="all">All</option>
+  </select>
+
+  
+  <select id="sort">
+    <option value="">Sort by Price</option>
+    <option value="low">Low → High</option>
+    <option value="high">High → Low</option>
+  </select>
+</div>
+
+  <p id="status">Loading...</p>
+
+  <div id="products"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
